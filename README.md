@@ -1,8 +1,6 @@
-## Herald Bao Di
+## Herald Di
 
-Computational psycholinguistics. I work on how language-model probabilities relate to human interpretation, using parallel English and Mandarin materials and Bayesian hierarchical models.
-
-Starting in January 2027, I will be a PhD student in Milena Rabovsky's Cognitive Neurosciences lab at the University of Potsdam, in the project *Interpretable Surprisal: Language Models Between Linguistic Structure and Neural Evidence*. Before that I studied computational linguistics at Saarland University.
+Computational psycholinguist. I work on how language-model probabilities relate to human interpretation, using parallel English and Mandarin materials and Bayesian hierarchical models.
 
 ### Research code
 
